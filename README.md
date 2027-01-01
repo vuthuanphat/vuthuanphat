@@ -1,59 +1,22 @@
-<div align="center">
-  <img src="assets/neon-banner.png" alt="Edgar Vũ — Cyno builder. Code. Build. Repeat. Neon streetwear artwork with a hooded coder." width="100%" />
-  <br /><br />
-  <a href="https://cyno.com.vn/"><img src="assets/link-cyno.svg" alt="Visit Cyno" height="38" /></a>&nbsp;
-  <a href="https://github.com/vuthuanphat/lmti-atlas"><img src="assets/link-atlas.svg" alt="Explore LMTI Atlas — public alpha" height="38" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/thuan-phat-vu-035b101bb/"><img src="assets/link-linkedin.svg" alt="Connect on LinkedIn" height="38" /></a>
-  <br /><br />
-  <img src="assets/terminal-typing.svg" alt="Terminal: Cyno // business software + AI. LMTI Atlas // public alpha. Build with intent. Ship with attitude." width="100%" />
-</div>
+<img src="assets/edgar-vu-cyno.png" width="480" alt="Edgar Vũ tại Cyno Software — Business Software, ERP &amp; AI">
 
-<br />
+Tôi là **Vũ Thuận Phát (Edgar Vũ)**. Ở [Cyno](https://cyno.com.vn/), tôi cùng đội ngũ xây phần mềm đặt lịch đa chi nhánh, ERP cho xưởng may và công cụ AI cho lập trình viên.
 
-### ⚡ `01 // THE BUILDER`
+**[Trao đổi dự án với Cyno](https://cyno.com.vn/lien-he)** · [Xem mã nguồn LMTI](https://github.com/vuthuanphat/lmti-atlas)
 
-I'm **Edgar Vũ**. I build business software and local-first AI tools at **[Cyno](https://cyno.com.vn/)**.
+## Dự án cùng đội ngũ Cyno
 
-My focus: giving AI coding agents useful project context, reusable knowledge, and reviewed lessons — with privacy boundaries built into the workflow.
+**[Karabox](https://cyno.com.vn/du-an/karabox) · Đang vận hành**<br>
+Khách muốn đổi giờ đặt chỗ. Nhân viên có thể xem lịch của từng chi nhánh và thông tin khách hàng trên cùng một hệ thống.
 
-```text
-edgar@cyno:~$ cat mindset.txt
-> make it useful
-> keep the context local
-> verify before you ship
-```
+**[Noir Garment Lab ERP](https://cyno.com.vn/du-an/noir-garment-lab-erp) · Đang phát triển**<br>
+Đơn hàng đang ở công đoạn nào? Kho đã xuất bao nhiêu vải cho đơn đó? Cyno đang kết nối dữ liệu đơn hàng, kho và tiến độ sản xuất để xưởng trả lời hai câu hỏi này.
 
-<img src="assets/neon-rule.svg" alt="" width="100%" />
+## Mã nguồn mở
 
-### 🧠 `02 // CURRENT BUILD`
+**[LMTI](https://github.com/vuthuanphat/lmti-atlas) · Alpha**<br>
+Tôi xây LMTI để trợ lý AI có thể dùng lại kiến thức dự án lưu trên máy. Lập trình viên có thể xem nguồn thông tin và duyệt thay đổi do trợ lý đề xuất.
 
-## [LMTI Atlas](https://github.com/vuthuanphat/lmti-atlas)
+---
 
-**Project memory. Better context. Less repeated exploration.**
-
-A local-first project memory and safety layer for AI coding agents.
-
-| Module | What it brings |
-| :--- | :--- |
-| 🗺️ **Project Atlas** | Compiles project knowledge into a reusable map. |
-| 🎯 **Task Context** | Generates relevant context with privacy-aware preflight checks. |
-| 🧩 **Reviewed Memory** | Preserves useful lessons through review and approval workflows. |
-
-**`PUBLIC ALPHA`** · TypeScript CLI · SQLite-backed memory · Experimental Go core
-
-Interfaces may change before a stable release. Memory supports source-code verification, tests, and human review.
-
-**[Explore the code →](https://github.com/vuthuanphat/lmti-atlas)**
-
-<img src="assets/neon-rule.svg" alt="" width="100%" />
-
-### 🛠️ `03 // THE TOOLBOX`
-
-<img src="assets/toolbox.svg" alt="TypeScript · Node.js · SQLite · Go (experimental)" width="100%" />
-
-<br />
-
-<div align="center">
-  <sub><strong>LOCAL FIRST. ALWAYS CURIOUS.</strong></sub><br />
-  <sub>Built with intent by Edgar Vũ / Cyno.</sub>
-</div>
+[Bài tôi viết về triển khai ERP](https://cyno.com.vn/kien-thuc/phan-mem-erp) · [LinkedIn](https://www.linkedin.com/in/thuan-phat-vu-035b101bb/)
